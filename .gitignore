@@ -1,0 +1,7 @@
+@"
+.env
+.venv/
+venv/
+__pycache__/
+chatbot.db
+"@ | Out-File -Encoding utf8 .gitignore
